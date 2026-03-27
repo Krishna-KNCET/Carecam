@@ -1,0 +1,22 @@
+{
+  "yolov8_weights": "models/best.pt",
+  "safety_model_weights": "models/best.pt",
+  "activity_model_weights": "models/best(3).pt",
+  "confidence_threshold": 0.25,
+  "draw_confidence_threshold": 0.12,
+  "safety_alert_confidence_threshold": 0.25,
+  "activity_alert_confidence_threshold": 0.25,
+  "safety_draw_confidence_threshold": 0.12,
+  "activity_draw_confidence_threshold": 0.05,
+  "iou_threshold": 0.4,
+  "frame_skip": 1,
+  "alert_cooldown_seconds": 5,
+  "camera_index": 0,
+  "camera_backend": "dshow",
+  "activity_alert_classes": [],
+  "save_dir": "captured_images",
+  "twilio_sid": "YOUR_SID",
+  "twilio_auth": "YOUR_TOKEN",
+  "twilio_from": "whatsapp:+14155238886",
+  "twilio_to": "whatsapp:+919095982031"
+}

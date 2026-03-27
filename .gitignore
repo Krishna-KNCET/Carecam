@@ -1,0 +1,26 @@
+# Environment files
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# ML training outputs (keep these ignored)
+runs/
+captured_images/
+
+# Large datasets (DON’T upload full dataset)
+dataset/
+
+# ❌ REMOVE model ignore (we want to upload it)
+# *.pt
+# *.pth
+
+# OS files
+.DS_Store
+Thumbs.db

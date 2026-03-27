@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+plyer
+requests
+numpy
+Flask

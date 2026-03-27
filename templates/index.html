@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CareCam AI Advanced Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <h1 class="brand">🎥 CareCam AI Advanced</h1>
+      <div class="header__right">
+        <span id="mode-badge" class="mode-badge">COMBINED</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Video Stream Section -->
+    <section class="panel video-panel">
+      <h2 class="panel__title">Live Monitoring Stream</h2>
+      <div class="stream-wrap">
+        <img id="live-feed" src="/video_feed" alt="CareCam AI live feed">
+      </div>
+    </section>
+
+    <!-- Mode Controls Section -->
+    <section class="panel controls-panel">
+      <h2 class="panel__title">Detection Mode</h2>
+      <div class="mode-buttons">
+        <button id="mode-safety" class="mode-btn" data-mode="safety">
+          🚨 Safety
+        </button>
+        <button id="mode-activity" class="mode-btn" data-mode="activity">
+          🏃 Activity
+        </button>
+        <button id="mode-combined" class="mode-btn active" data-mode="combined">
+          🔄 Combined
+        </button>
+      </div>
+      <p class="mode-desc">
+        <strong>Safety:</strong> Detect dangerous actions (falling, throwing, drowsy, fighting)
+        <br><strong>Activity:</strong> Detect general human movements
+        <br><strong>Combined:</strong> Run both models together
+      </p>
+    </section>
+
+    <!-- Statistics Cards -->
+    <section class="panel stats-panel">
+      <h2 class="panel__title">Detection Statistics</h2>
+      <div class="stats-grid">
+        <article class="stat-card">
+          <div class="stat-card__label">Total Detections</div>
+          <div id="total-detections" class="stat-card__value">0</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__label">Abnormal Events</div>
+          <div id="abnormal-events" class="stat-card__value">0</div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-card__label">Alerts Sent</div>
+          <div id="alerts-sent" class="stat-card__value">0</div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Alert Box -->
+    <section class="panel alert-panel">
+      <h2 class="panel__title">Latest Alert</h2>
+      <div id="alert-box" class="alert-box">
+        <div class="alert-box__content">
+          <div class="alert-icon">ℹ️</div>
+          <div class="alert-text">
+            <div class="alert-message">No alerts yet</div>
+            <div class="alert-time">System ready</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

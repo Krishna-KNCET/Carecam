@@ -1,0 +1,26 @@
+train: C:/KRISHNA/program/project/carecam_ai_advanced/dataset/train/images
+val: C:/KRISHNA/program/project/carecam_ai_advanced/dataset/valid/images
+test: C:/KRISHNA/program/project/carecam_ai_advanced/dataset/test/images
+
+nc: 5
+
+names:
+  0: falling
+  1: running
+  2: throwing
+  3: drowsy
+  4: walking
+  5: calling
+  6: clapping
+  7: cycling
+  8: dancing
+  9: drinking
+  10: eating
+  11: fighting
+  12: hugging
+  13: laughing
+  14: listening_to_music
+  15: sitting
+  16: sleeping
+  17: texting
+  18: using_laptop
