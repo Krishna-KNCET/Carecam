@@ -163,7 +163,7 @@ By default, only `falling`, `throwing`, and `drowsy` trigger alerts — everythi
 
 If this project is useful to you, a star on the repository helps others discover it.
 
-<div align="center">
+<div align="justify">
 
 *Built with YOLOv8, too much coffee, and a mild fear of missing a fall alert.*
 
