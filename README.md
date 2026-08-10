@@ -51,17 +51,17 @@ When a detection crosses a confidence threshold for an abnormal class, the syste
 
 ```mermaid
 flowchart LR
-    A["Webcam"] --> B["Frame Skip"]
-    B --> C1["Safety Model\nYOLOv8"]
-    B --> C2["Activity Model\nYOLOv8"]
-    C1 --> D["Merge Detections"]
+    A[Webcam] --> B[Frame Skip]
+    B --> C1[Safety Model - YOLOv8]
+    B --> C2[Activity Model - YOLOv8]
+    C1 --> D[Merge Detections]
     C2 --> D
-    D --> E{"Abnormal class?"}
-    E -->|Yes| F["Alert: Face Blur\n+ Snapshot + Notify"]
-    E -->|No| G["Annotated Frame"]
+    D --> E{Abnormal class?}
+    E -->|Yes| F[Alert: Blur, Snapshot, Notify]
+    E -->|No| G[Annotated Frame]
     D --> G
-    G --> H["Flask MJPEG Stream"]
-    H --> I["Browser Dashboard"]
+    G --> H[Flask MJPEG Stream]
+    H --> I[Browser Dashboard]
 ```
 
 ---
